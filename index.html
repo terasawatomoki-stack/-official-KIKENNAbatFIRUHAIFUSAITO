@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATファイル配布サイト</title>
+    <style>
+        body{ margin:0; font-family:"Hiragino Sans","Yu Gothic",sans-serif; background:linear-gradient(135deg,#0f172a,#1e293b); color:white; }
+        header{ text-align:center; padding:40px 20px 20px; }
+        header h1{ margin:0; font-size:2rem; }
+        header p{ margin-top:10px; color:#cbd5e1; font-size:1rem; }
+        .container{ max-width:1000px; margin:0 auto; padding:20px; }
+        .notice{ margin:0 auto 25px; max-width:900px; background:rgba(34,197,94,0.12); border:1px solid rgba(34,197,94,0.3); color:#dcfce7; padding:16px; border-radius:12px; line-height:1.8; font-size:1rem; }
+        .card-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+        .card{ background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:20px; box-shadow:0 8px 24px rgba(0,0,0,0.25); backdrop-filter:blur(8px); transition:transform 0.2s ease, box-shadow 0.2s ease; }
+        .card:hover{ transform:translateY(-4px); box-shadow:0 12px 28px rgba(0,0,0,0.35); }
+        .card h2{ margin-top:0; font-size:1.25rem; }
+        .card p{ color:#dbeafe; line-height:1.6; min-height:72px; }
+        .download-btn{ display:inline-block; margin-top:10px; padding:12px 18px; border-radius:10px; text-decoration:none; color:white; background:linear-gradient(135deg,#2563eb,#38bdf8); font-weight:bold; transition:opacity 0.2s ease; }
+        .download-btn:hover{ opacity:0.85; }
+        .memo{ margin-top:24px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:14px 16px; line-height:1.8; color:#cbd5e1; font-size:0.95rem; }
+        footer{ text-align:center; padding:30px 20px; color:#94a3b8; font-size:0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>危険なBATファイル配布サイト</h1>
+    <p>BSOD出現やシャットダウン阻止などの危険なBATファイルを配布しています。また、このプログラムを他人のPCで勝手に起動した場合、 電子計算機損壊等業務 妨害罪（刑法234条の2）で5年以下の懲役または100万円以下の罰金を課せられます。絶対に止めてください。また、このBATファイルによってPCが破損したとしても当ちゃーんねるは一切責任を負いません(重要) 
+</p>
+</header>
+
+<div class="container">
+    <div class="notice">
+       《お知らせ》ダウンロードしたファイルは <strong>ZIP形式</strong> です。解凍してから中のBATファイルをご利用ください。また、このプログラムを他人のPCで勝手に起動した場合、 電子計算機損壊等業務 妨害罪（刑法234条の2）で5年以下の懲役または100万円以下の罰金を課せられます。絶対に止めてください。また、このBATファイルによってPCが破損したとしても当ちゃーんねるは一切責任を負いません(重要) 
+    </div>
+
+    <div class="card-grid">
+        <!-- BSOD -->
+        <div class="card">
+            <h2></h2>
+            <p>これは、Windowsの重要ファイルsvchost.exeをプロセス終了をして、CRITICAL_PROCESS_DIEDとなります。(これでこのPCがぶっ壊れても等チャンネルは一切責任を負いません。)　対応OS:Windows11　使い方：ダウンロードしたzipファイルを展開し、中のBATファイルを右クリックし、管理者として実行を押してください。</p>
+            <a class="download-btn" href="tool1.zip" download>ZIPをダウンロード(ともきちゃーんねる作)</a>
+        </div>
+
+        <!-- 定型文入力補助ツール -->
+        <div class="card">
+            <h2>シャットダウン阻止</h2>
+            <p>シャットダウンを阻止するプログラムです。実行中のshutdown.exeを実行中に停止します。シャットダウン阻止を止めたい場合は、タスクマネージャからプロセス終了してください。(これでPCがぶっ壊れても、等チャンネルは一切責任を負いません。)　対応OS:Windows11使い方：ダウンロードしたzipファイルを展開し、管理者として実行してください</p>
+            <a class="download-btn" href="tool2.zip" download>ZIPをダウンロード(ともきちゃーんねる作)</a>
+        </div>
+    </div>
+
+    <div class="memo">
+        <strong>💡 安全にご利用いただくために：</strong><br>
+        《お知らせ》ダウンロードしたファイルは <strong>ZIP形式</strong> です。解凍してから中のBATファイルをご利用ください。また、このプログラムを他人のPCで勝手に起動した場合、 電子計算機損壊等業務 妨害罪（刑法234条の2）で5年以下の懲役または100万円以下の罰金を課せられます。絶対に止めてください。また、このBATファイルによってPCが破損したとしても当ちゃーんねるは一切責任を負いません
+    </div>
+
+    <footer>
+        © 2026 ともきちゃーんねる
+    </footer>
+</div>
+
+</body>
+</html>
